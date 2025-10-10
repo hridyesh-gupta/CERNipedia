@@ -1,3 +1,6 @@
+# Homepage of CERNipedia
+<img width="3456" height="3208" alt="screencapture-wiki-shared-siscern-org-index-php-Main-Page-2025-09-12-17_40_45" src="https://github.com/user-attachments/assets/b0c96f5b-59f8-47ac-81c9-d8965b26c51a" />
+
 # MediaWiki
 
 MediaWiki is a free and open-source wiki software package written in PHP. It
